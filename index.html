@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="style.css">
+
+
+    <div class="container">
+        <header>
+            <h1>🎲 DecideYa</h1>
+            <p>La mejor forma de tomar decisiones</p>
+        </header>
+
+        <main>
+            <!-- Input para agregar opciones -->
+            <div class="input-section">
+                <div class="input-group">
+                    <input type="text" id="optionInput" placeholder="Escribe una opción..." maxlength="50">
+                    <button id="addBtn" class="btn-primary">➕ Agregar</button>
+                </div>
+            </div>
+
+            <!-- Lista de opciones -->
+            <div class="options-section">
+                <div id="optionsList" class="options-list"></div>
+                <div class="actions">
+                    <button id="clearBtn" class="btn-secondary">🗑️ Borrar todo</button>
+                    <button id="decideBtn" class="btn-accent" disabled>🎯 Elegir al azar</button>
+                </div>
+            </div>
+
+            <!-- Resultado -->
+            <div id="resultSection" class="result-section hidden">
+                <div class="winner-card">
+                    <div class="confetti"></div>
+                    <div class="star"></div>
+                    <h2 id="winnerText">¡Tu decisión!</h2>
+                    <div id="winnerOption" class="winner-option"></div>
+                    <button id="newDecisionBtn" class="btn-primary">🔄 Nueva decisión</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>✨ Hecho con amor para ayudarte a decidir</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
